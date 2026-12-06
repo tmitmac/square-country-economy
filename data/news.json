@@ -1,5 +1,5 @@
 {
-  "lastCollected": "2026-12-05T00:57:13.662Z",
+  "lastCollected": "2026-12-06T00:02:30.059Z",
   "articles": [
     {
       "id": "https://www.bbc.co.uk/news/articles/c3gr84w85glyo?at_medium=RSS&at_campaign=rss",
@@ -19104,6 +19104,198 @@
       "topic": "economic_news",
       "status": "unreviewed",
       "collectedAt": "2026-12-05T00:57:13.662Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+      "title": "Community cafe tackles food poverty and isolation",
+      "description": "New community kitchen will help those struggling with the cost of living and loneliness.",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-05T12:20:06.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.481Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+      "title": "Thousands of toys on offer from £1 at charity sale",
+      "description": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-05T07:16:33.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.481Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-05T01:32:28.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.481Z"
+    },
+    {
+      "id": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "description": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T19:15:21.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+      "description": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the Guardian has learned. Sources within the Department for Environment, Food & Rural Affairs (Defra) and Natural England said the Treasury had asked for a demonstration of value for money of the sustainable farming incentive (SFI) budget, which ran to £738m in 2025-26. Continue reading...",
+      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T17:00:31.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+      "description": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand. Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with “more price competition”. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T11:00:24.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.theguardian.com/business/2026/dec/05/problems-faced-female-delivery-drivers-uk",
+      "title": "‘I used to put my kids in the car’: the problems faced by female delivery drivers",
+      "description": "Childcare and access to toilets are among the issues cited by women working in the sector in the UK “Please can I use your toilet?” Catherine Meechan asks a member of staff at a restaurant where she was collecting a bag of food. “No,” is the sharp answer. “I could understand it if the place had been full of customers, or if there was a whole queue of delivery drivers waiting to use the toilet,” she says. “But it was completely empty.” Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/05/problems-faced-female-delivery-drivers-uk",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T12:00:26.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "description": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said. It is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% and is subject to UN inspection. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T16:23:16.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+      "title": "FT journalists escalate row over order to return to office four days a week",
+      "description": "Exclusive: Union members vote to take dispute to Acas with NUJ saying management have not ‘presented a business case’ for move Journalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week. Members of the FT’s union have overwhelmingly voted to take the dispute to Acas, the government-backed workplace conciliation service, the final stage under the FT and National Union of Journalists house agreement. Continue reading...",
+      "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T07:00:20.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.theguardian.com/money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren",
+      "title": "UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren",
+      "description": "From April pension savings will be within the scope of IHT – and the effective tax rate could be as high as 69% From splashing out on family holidays to paying into pensions for grandchildren, well-off older people are accelerating their spending and gift-giving to avoid being “hammered” with tax from next spring. It is four months until major changes to inheritance tax come in, and financial advisers and wealth planners are being kept busy helping people take action now so they are not hit with a big bill later. Continue reading...",
+      "url": "https://www.theguardian.com/money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T10:00:24.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+      "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+      "description": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling from wide-ranging tariffs imposed by the Trump administration on imports. Lynn Potyen, owner of The GameBoard, a specialty tabletop game store in Sheboygan, Wisconsin, said the 18 months since the first tariffs were enacted in April 2025 had been “a huge struggle”. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T12:00:26.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application",
+      "title": "Tensions rise as council ruling looms on RFU’s Twickenham concert plan",
+      "description": "The Rolling Stones, U2 and Rihanna have rocked venue but local residents are digging their heels in as decision nears on plan to lure back the bands With a few minutes remaining of England’s wretched defeat by New Zealand last week, Twickenham let out a collective groan. On the big screen a message warned of an incident at Twickenham railway station. Delays were expected, detours advised. Rain was teeming down, Marcus Smith’s humiliating slip had just summed up England’s day and now this. To be a fly on the wall of the president’s suite. The Rugby Football Union hopes its planning application to host more concerts at Twickenham will be heard this month and transport is among the thorniest issues. The Nations Championship finals weekend was not a test event – the RFU can hold as much sport as it likes at Twickenham, within reason. But there were parallels because three major events were held on consecutive days. Continue reading...",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T08:00:21.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
+      "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
+      "description": "Extending the licence fee to streamers would only stoke public resentment – but the broadcaster is crucial to our national wellbeing, and we must say so “Slopaganda” is, according to the publishers of the Oxford English Dictionary, officially its word of 2026. If it doesn’t ring any bells, you’ll know it when you see it: crude, emotionally provocative AI-generated content that drives a political agenda. Think of those tacky memes of Donald Trump as Jesus, or more seriously of what Radosław Sikorski, Poland’s foreign minister, calls “cognitive war” – the Russian strategy of industrial disinformation and psychological manipulation that makes a modern battlefield of all our minds. That slopaganda beat “doomerism” and “post-literate” to the dictionary crown sums up what a truly rotten year it’s been for truth, optimism, reading, thinking and storytelling. If only we had a national institution promoting all five, eh? Gaby Hinsliff is a Guardian columnist Continue reading...",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T07:00:19.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+      "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
+      "description": "Lawmakers release transcript of their questioning CEO on Nvidia’s business dealings and his affair with a woman suspected of being a Chinese spy Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his company’s operations and his affair with a suspected spy from China, according to a transcript released late Friday. The committees said Huang said “I do not recall” 138 times and “I don’t know” 122 times during his testimony, according to a summary of the nearly 300-page transcript. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T01:35:10.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "description": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming together to pressure the government to act on AI. Rather than darts or raffles, pubs and community centres are hosting heated debates on job-stealing chatbots and the loud hum of datacentres. While sharing different politics, jobs and economic backgrounds, concerned Britons are joining forces against the unregulated technology. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-05T15:20:27.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:29.824Z"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "description": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "source": "CNBC Economy",
+      "publishedAt": "2026-12-05T13:00:01.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-06T00:02:30.059Z"
     }
   ]
 }
