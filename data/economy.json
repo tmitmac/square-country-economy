@@ -1,25 +1,25 @@
 {
   "country": "Square Country",
   "currency": "SC$",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "economy": {
-    "population": 12724057,
-    "gdp": 1103298358229,
-    "gdpGrowth": 4.148525648806389,
-    "inflation": 2.9499,
-    "unemployment": 3.9568,
+    "population": 12724300,
+    "gdp": 1103457164305,
+    "gdpGrowth": 3.990653838273195,
+    "inflation": 2.9491,
+    "unemployment": 3.9576,
     "interestRate": 3.75,
-    "governmentRevenue": 246815870890,
-    "governmentExpenditure": 284127587982,
-    "governmentDebt": 389682920821,
-    "exports": 242912624759,
-    "imports": 231253213280,
-    "exchangeRateUSD": 0.7101
+    "governmentRevenue": 246840242705,
+    "governmentExpenditure": 284155644140,
+    "governmentDebt": 389785154798,
+    "exports": 242947103490,
+    "imports": 231286421240,
+    "exchangeRateUSD": 0.71004
   },
   "simulation": {
     "version": 2,
-    "priceIndex": 100.65546848654495,
-    "realGDP": 1096113678489.7909,
+    "priceIndex": 100.66348387800095,
+    "realGDP": 1096184159135.9329,
     "activeShocks": [
       {
         "eventId": "8e04c45a-e6f7-400b-a236-b4ff41e72c3d",
@@ -40,15 +40,14 @@
       "8e04c45a-e6f7-400b-a236-b4ff41e72c3d"
     ],
     "sectors": {
-      "consumption": 646046892785,
-      "investment": 222294539396,
-      "governmentPurchases": 223297514569,
-      "exports": 242912624759,
-      "imports": 231253213280
+      "consumption": 646135178143,
+      "investment": 222341739846,
+      "governmentPurchases": 223319564066,
+      "exports": 242947103490,
+      "imports": 231286421240
     },
-    "outputGap": 0.6930243834389893,
+    "outputGap": 0.6929560770083887,
     "growthWindow": [
-      0.00018898198922495657,
       0.0001888827299098157,
       0.00018878028510861542,
       0.00018867500090151857,
@@ -77,8 +76,9 @@
       0.00006528853216198049,
       0.00006504067106488339,
       0.00006479447342180162,
-      0.00006454959799674818
+      0.00006454959799674818,
+      0.0000642984215310492
     ],
-    "potentialRealGDP": 1088569625553.5481
+    "potentialRealGDP": 1088640359606.3512
   }
 }

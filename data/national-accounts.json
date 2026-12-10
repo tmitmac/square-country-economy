@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "currency": "SC$",
   "gdp": {
-    "consumption": 646046892785,
-    "investment": 222294539396,
-    "governmentPurchases": 223297514569,
-    "exports": 242912624759,
-    "imports": 231253213280,
-    "nominalGDP": 1103298358229,
-    "realGDP": 1096113678489.7909,
-    "priceIndex": 100.65546848654495,
-    "estimatedRealGrowth": 4.148525648806389
+    "consumption": 646135178143,
+    "investment": 222341739846,
+    "governmentPurchases": 223319564066,
+    "exports": 242947103490,
+    "imports": 231286421240,
+    "nominalGDP": 1103457164305,
+    "realGDP": 1096184159135.9329,
+    "priceIndex": 100.66348387800095,
+    "estimatedRealGrowth": 3.990653838273195
   },
   "fiscal": {
-    "revenue": 246815870890,
-    "expenditure": 284127587982,
-    "balance": -37311717092,
-    "debt": 389682920821,
-    "debtToGDPPercent": 35.31981335008183
+    "revenue": 246840242705,
+    "expenditure": 284155644140,
+    "balance": -37315401435,
+    "debt": 389785154798,
+    "debtToGDPPercent": 35.323995113439835
   },
   "trade": {
-    "exports": 242912624759,
-    "imports": 231253213280,
-    "balance": 11659411479
+    "exports": 242947103490,
+    "imports": 231286421240,
+    "balance": 11660682250
   },
-  "population": 12724057,
-  "nominalGDPPerCapita": 86709.63657495404,
+  "population": 12724300,
+  "nominalGDPPerCapita": 86720.46118882767,
   "checks": {
     "gdpIdentity": true,
     "realNominalGDP": true,
