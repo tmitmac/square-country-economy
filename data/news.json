@@ -1,5 +1,5 @@
 {
-  "lastCollected": "2026-12-19T21:16:38.813Z",
+  "lastCollected": "2026-12-20T21:35:54.770Z",
   "articles": [
     {
       "id": "https://www.bbc.co.uk/news/articles/c3gr84w85glyo?at_medium=RSS&at_campaign=rss",
@@ -24936,6 +24936,162 @@
       "topic": "economic_news",
       "status": "unreviewed",
       "collectedAt": "2026-12-19T21:16:38.718Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-20T00:40:33.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.533Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-20T09:37:08.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.533Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+      "title": "BBQ was used to heat home, fire service says",
+      "description": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-20T07:40:58.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.534Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+      "title": "The food banks relieving Christmas anxiety",
+      "description": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-20T06:47:12.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.534Z"
+    },
+    {
+      "id": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+      "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+      "description": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years longer to complete than previously expected. The bill for decommissioning the state-owned site in Cumbria is now forecast to cost £190.7bn, according to financial accounts. The expected completion of work has been pushed back from 2120 to 2145. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-20T07:00:02.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.683Z"
+    },
+    {
+      "id": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
+      "title": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
+      "description": "Salim Patel’s Adhan Group has been more low key than rivals the Issa brothers – but the tough dealer has high hopes With his acquisition of Poundland, Salim Patel is being propelled from low-key Blackburn property investor to UK-wide retail entrepreneur, pitting him against his billionaire neighbours the Issa brothers, best known for buying Asda. Patel’s Adhan Group, which he co-founded with brother Mushtaq in 2003, appears to have begun with investments in residential properties before moving on to office blocks, industrial sites and then shopping centres. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-20T14:00:07.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.683Z"
+    },
+    {
+      "id": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+      "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+      "description": "Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk Thousands of Jaguar owners are being stopped from fully charging their electric cars because of fears that the battery could catch fire. Owners of some types of Jaguar Land Rover’s top-selling I-Pace have been told they need a software update that will reduce the maximum charge of the battery to 90% of its capacity. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-20T15:33:54.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.683Z"
+    },
+    {
+      "id": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
+      "title": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
+      "description": "‘Cinderella’ mode of transport attracting new operators and routes in Great Britain as travellers lured by cheapness, comfort and convenience Come Christmas, there is one mode of transport that sparkles – and it’s not the sleigh. As trains stop for engineering work across Britain’s railways, it is the season for the perennial Cinderella service, the coach, to step up. Coach travel will be the only long-distance public transport available across the country on 25 and 26 December and the sole choice in some places for the whole holiday period as engineering works disrupt intercity trains in London, Birmingham and elsewhere. Continue reading...",
+      "url": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-20T10:00:03.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.683Z"
+    },
+    {
+      "id": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+      "title": "How long can organisations keep your data, and should you be concerned?",
+      "description": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or organisation until they got an email telling them their information had been stolen. You may have moved on – either by not buying from a retailer for years, or by closing or transferring an account – but there’s a chance your data is still lurking on a system somewhere. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-20T12:00:05.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.683Z"
+    },
+    {
+      "id": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "description": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email, free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-20T03:19:54.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.683Z"
+    },
+    {
+      "id": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+      "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+      "description": "The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules “People from overseas have always made a major contribution to the UK, economically and culturally,” says Andy Burnham in his ambitious 10-year plan for Britain. The government will “reject calls for net zero migration or even net minus”, according to the 200-page tome published last week. But more controlled migration will mean that “communities across Britain can genuinely welcome newcomers, without fearing that change will come too quickly”. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-20T13:07:30.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.683Z"
+    },
+    {
+      "id": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
+      "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+      "description": "How much a traveller is refunded, if at all, varies – even between operators on the same route – but change is afoot Tom Davison* frequently travels by train between Sheffield and London. If his train is delayed by 20 minutes, he sometimes gets compensation, but on other occasions he doesn’t. It depends which operator is running the service. If Davison takes a train operated by East Midlands Railway (EMR) or Northern Rail and it is delayed by more than 15 minutes, he will get 25% of the ticket price back. If he does the same journey on the same line but on a service run by Hull Trains, he will get nothing for any delay that is less than 30 minutes. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-20T07:00:03.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.683Z"
+    },
+    {
+      "id": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+      "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+      "description": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family’s safe word. At that point the phone line goes dead. Continue reading...",
+      "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-20T07:00:03.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-20T21:35:54.683Z"
     }
   ]
 }
