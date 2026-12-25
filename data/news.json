@@ -1,5 +1,5 @@
 {
-  "lastCollected": "2026-12-24T22:53:28.727Z",
+  "lastCollected": "2026-12-25T22:53:42.436Z",
   "articles": [
     {
       "id": "https://www.bbc.co.uk/news/articles/c3gr84w85glyo?at_medium=RSS&at_campaign=rss",
@@ -26664,6 +26664,102 @@
       "topic": "economic_news",
       "status": "unreviewed",
       "collectedAt": "2026-12-24T22:53:28.727Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "title": "China warns of global economic chaos over US chip law",
+      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-25T22:53:42.022Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "description": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-25T08:19:46.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-25T22:53:42.022Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+      "description": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-25T07:52:16.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-25T22:53:42.022Z"
+    },
+    {
+      "id": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "description": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-25T00:33:24.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-25T22:53:42.274Z"
+    },
+    {
+      "id": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+      "description": "Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion The “tale of two halves” in the British property market is forecast to carry on into 2027, with prices in northern England and Scotland expected to keep rising – but warnings of a “silent housing crash” in London. The housing market got off to a buoyant start in 2026, but lost momentum after the Iran war sharply drove up inflation and interest rates, increasing the cost of mortgages. The Bank of England raised its base rate to 4% in November and further rises are expected. Average mortgage rates have risen from 4.9% in January to almost 6% for two and five-year fixes, and fewer than 60,000 new mortgages have been approved every month since May. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-25T13:00:53.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-25T22:53:42.275Z"
+    },
+    {
+      "id": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "description": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill. The figure includes overdue corporation tax, VAT and pay as you earn, the system used by HM Revenue and Customs to collect income tax and national insurance from employees’ salaries. Continue reading...",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-25T08:00:47.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-25T22:53:42.275Z"
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+      "description": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services. Even Italy, which for years has courted the wealthy with a generous flat tax regime on overseas income, has debated an “exit tax” on high-net-worth individuals leaving the country this year. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-25T08:00:47.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-25T22:53:42.275Z"
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "description": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "source": "The Guardian Business",
+      "publishedAt": "2026-12-25T06:00:45.000Z",
+      "language": "English",
+      "topic": "economic_news",
+      "status": "unreviewed",
+      "collectedAt": "2026-12-25T22:53:42.275Z"
     }
   ]
 }
